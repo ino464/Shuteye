@@ -1,3 +1,5 @@
+## Closes Issue #
+
 ## Summary
 <!-- Briefly describe the changes made in this PR and why they are needed. -->
 
