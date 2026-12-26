@@ -47,6 +47,7 @@ jobs:
           projectPath: Shuteye
           targetPlatform: StandaloneWindows64   # use WebGL for a browser build
           buildName: Shuteye
+          containerRegistryImageVersion: '4'    # Unity 6.7 needs GameCI's newer images
 
       # 4. Attach the finished game to the run so anyone can download it
       - name: Upload build
