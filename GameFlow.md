@@ -13,15 +13,21 @@ _this is a script to test out the VN system. By no means is this a final script!
 
 **The 1st Official:** So you want to challenge me?
 
-**Player:** Yes. I need to challenge you. I need to challenge you to restore glory to The 1st Chamber.
+**Player:** I need to challenge you. So that the First Chamber has a chance of becoming something more than a dump.
 
-**Narrator:** The 1st Official narrows his cateracted eyes. He's smelling a lie.
+**Narrator:** The 1st Official narrows his cateracted eyes. He's smelling a half-truth.
 
 **The 1st Official:** There's more to your story, is there? That's not the only reason.
 
 **Player:** ...Yes.
 
-**The 1st Official:** Well it doesn't matter to me. As long as you play me a game of Shuteye that's fair and square. No shady tricks. I'll hear you if you do something, and I'll smell your guilt.
+**The 1st Official:** Well it doesn't matter to me. As long as you play me a game of Shuteye. REAL Shuteye. I'll hear you if you do something shady, and I'll smell your guilt.
+
+**The 1st Official:** Take your bullet. Pick a chamber. We let the dice decide which chamber is struck.
+
+**Player:** And if my chamber is empty?
+
+**The 1st Official:** Then you better hope I believe otherwise.
 
 Progress to battle 
 
