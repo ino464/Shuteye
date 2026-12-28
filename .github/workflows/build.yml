@@ -5,6 +5,11 @@ name: Build Shuteye
 on:
   pull_request:        # runs when a pull request into main is opened or updated
     branches: [main]
+  push:                # runs after a merge, so new pull requests can reuse main's Library cache
+    branches: [main]
+    paths:
+      - 'Shuteye/**'
+      - '.github/workflows/build.yml'
   workflow_dispatch:   # adds a "Run workflow" button in the Actions tab
 
 permissions:
