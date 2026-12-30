@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1efe9e8af42df7140bb6f1692c9fb75e, type: 3}
+  m_Name: Chapter01
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterData
+  backgroundName: Wilted Shack
+  background: {fileID: 0}
+  speakers:
+  - name: The 1st Official
+    portrait: {fileID: 0}
+  lines:
+  - speaker: 
+    showCharacter: The 1st Official
+    text: In the blistering noon, in a wilted shack, sits an old, stubborn man, stuck in his own ways.
+  - speaker: 
+    showCharacter: The 1st Official
+    text: This man is the Official of the 1st Chamber. He is blind, but his experience is nothing to scoff at.
+  - speaker: 
+    showCharacter: The 1st Official
+    text: Wrapped around his dilapidated walking stick, rustling like little bells, is evidence of his experience. A bullet for every match of Shuteye won.
+  - speaker: 
+    showCharacter: The 1st Official
+    text: The old man spits into a spittoon by his feet.
+  - speaker: The 1st Official
+    showCharacter: 
+    text: So you want to challenge me?
+  - speaker: Player
+    showCharacter: 
+    text: I need to challenge you. So that the First Chamber has a chance of becoming something more than a dump.
+  - speaker: 
+    showCharacter: The 1st Official
+    text: The 1st Official narrows his cataracted eyes. He's smelling a half-truth.
+  - speaker: The 1st Official
+    showCharacter: 
+    text: There's more to your story, is there? That's not the only reason.
+  - speaker: Player
+    showCharacter: 
+    text: ...Yes.
+  - speaker: The 1st Official
+    showCharacter: 
+    text: Well it doesn't matter to me. As long as you play me a game of Shuteye.
+  - speaker: The 1st Official
+    showCharacter: 
+    text: 'REAL Shuteye. '
+  - speaker: The 1st Official
+    showCharacter: 
+    text: I'll hear you if you do something shady, and I'll smell your guilt.
+  - speaker: The 1st Official
+    showCharacter: 
+    text: Take your bullet. Pick a chamber. We let the dice decide which chamber is struck.
+  - speaker: Player
+    showCharacter: 
+    text: And if my chamber is empty?
+  - speaker: The 1st Official
+    showCharacter: 
+    text: Then you better hope I believe otherwise.
