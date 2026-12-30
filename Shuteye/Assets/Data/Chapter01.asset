@@ -30,14 +30,14 @@ MonoBehaviour:
   - speaker: 
     showCharacter: The 1st Official
     text: The old man spits into a spittoon by his feet.
-  - speaker: The 1st Offcial
+  - speaker: The 1st Official
     showCharacter: 
     text: So you want to challenge me?
   - speaker: Player
     showCharacter: 
     text: I need to challenge you. So that the First Chamber has a chance of becoming something more than a dump.
-  - speaker: The 1st Official
-    showCharacter: 
+  - speaker: 
+    showCharacter: The 1st Official
     text: The 1st Official narrows his cataracted eyes. He's smelling a half-truth.
   - speaker: The 1st Official
     showCharacter: 
