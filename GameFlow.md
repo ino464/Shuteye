@@ -7,7 +7,7 @@ _this is a script to test out the VN system. By no means is this a final script!
 
 **Narrator:** This man is the Official of the 1st Chamber. He is blind, but his experience is nothing to scoff at.
 
-**Narrator:** Wrapped around his dilapitated walking stick, rustling like little bells, is evidence of his experience. A bullet for every match of Shuteye won.
+**Narrator:** Wrapped around his dilapidated walking stick, rustling like little bells, is evidence of his experience. A bullet for every match of Shuteye won.
 
 **Narrator:** The old man spits into a spittoon by his feet.
 
@@ -15,7 +15,7 @@ _this is a script to test out the VN system. By no means is this a final script!
 
 **Player:** I need to challenge you. So that the First Chamber has a chance of becoming something more than a dump.
 
-**Narrator:** The 1st Official narrows his cateracted eyes. He's smelling a half-truth.
+**Narrator:** The 1st Official narrows his cataracted eyes. He's smelling a half-truth.
 
 **The 1st Official:** There's more to your story, is there? That's not the only reason.
 

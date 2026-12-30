@@ -67,7 +67,8 @@ public class StoryPlayer : MonoBehaviour
 
         // Narration and the player aren't in the speakers list,
         // so whoever was already on screen stays there.
-        ChapterData.Speaker speaker = chapter.FindSpeaker(line.speaker);
+        string onScreen = string.IsNullOrEmpty(line.showCharacter) ? line.speaker : line.showCharacter;
+        ChapterData.Speaker speaker = chapter.FindSpeaker(onScreen);
         if (speaker != null)
         {
             character.Show(speaker.portrait, speaker.name);

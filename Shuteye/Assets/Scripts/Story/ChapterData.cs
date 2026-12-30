@@ -21,6 +21,8 @@ public class ChapterData : ScriptableObject
     {
         [Tooltip("Who is talking. Leave empty for narration.")]
         public string speaker;
+        [Tooltip("Optional. Puts this character on screen even if they aren't talking.")]
+        public string showCharacter;
 
         [TextArea(2, 4)]
         public string text;
